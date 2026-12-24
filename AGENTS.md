@@ -1,4 +1,4 @@
-# Agent instructions: filemaker-alfred-snippets
+# Agent instructions: sureforge-fm-snippets
 
 <!-- fleet-core:begin (generated: edit the fleet source, not this block) -->
 ## Fleet core
@@ -54,8 +54,7 @@ Applies to new work after a repository adopts this baseline; do not retroactivel
 - Never import or open the bundle on the owner's Mac. Double-clicking or running `open` on `FileMaker_Functions.alfredsnippets` imports 360 snippets into the real Alfred setup, where `;fm` triggers expand in any app and may collide with keywords the owner already has. Installation is the owner's step (`docs/INSTALL.md`). To inspect the bundle, unzip a copy into a temporary directory (`unzip -q` into an empty folder) and read the JSON; do not run anything from it.
 - Snippet text is typed into the owner's FileMaker calculations and other editors. Keep snippets to plain FileMaker syntax; do not add Alfred dynamic placeholders (such as clipboard, date or cursor tokens) or any text that runs on expansion. None exist today (checked across all 360 snippets).
 - Do not add anything personal to a snippet or to the docs: no real field, table, file, customer or server names, and no credentials. Use generic placeholders such as `table`, `field`, `id`.
-- `internal/operator-notes/README.md` describes the retired ORC Planner (it carries a status note saying so). It is not an agent instruction; do not follow it. Do not store secrets or machine-local paths in `internal/operator-notes/`.
-- The Alfred setting named in `docs/INSTALL.md` ("Automatically expand snippets by keyword") was not checked against a current Alfred; treat the menu path as unverified.
+- The Alfred and macOS settings in `docs/INSTALL.md` follow Alfred's own help pages (read 2026-12-23). They were not tried in a running Alfred.
 
 ### Skills
 - This repository expects no hub skills.

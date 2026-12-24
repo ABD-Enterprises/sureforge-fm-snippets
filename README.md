@@ -10,11 +10,20 @@ Claris FileMaker developers using macOS and the [Alfred](https://www.alfredapp.c
 
 ## Installation
 
-1. Download the [`FileMaker_Functions.alfredsnippets`](FileMaker_Functions.alfredsnippets) file from this repository.
-2. Double-click the file to import it into Alfred.
-3. Ensure the Snippets feature is enabled in Alfred's preferences.
+You need macOS, [Alfred](https://www.alfredapp.com/) and a paid [Alfred Powerpack](https://www.alfredapp.com/powerpack/) licence.
 
-For more detailed instructions, see [INSTALL.md](docs/INSTALL.md).
+1. Download [`FileMaker_Functions.alfredsnippets`](https://github.com/ABD-Enterprises/sureforge-fm-snippets/raw/main/FileMaker_Functions.alfredsnippets).
+2. Double-click the file and confirm the import in Alfred.
+3. In Alfred Preferences, open **Features > Snippets** and check **Automatically expand snippets by keyword**. Alfred has this off by default.
+4. In macOS, open **System Settings > Privacy & Security > Accessibility** and turn on Alfred. Without it, Alfred cannot see the keywords you type.
+
+If nothing expands, see [INSTALL.md](docs/INSTALL.md#if-nothing-expands).
+
+## First Use
+
+1. Open a calculation in FileMaker Pro, or any text editor.
+2. Type `;fmif`. Alfred replaces it with `If ( test ; resultIfTrue ; resultIfFalse )`.
+3. Replace each name with your own value, for example `If ( Invoice::Total > 0 ; "Due" ; "Paid" )`.
 
 ## Example Triggers
 
@@ -26,6 +35,14 @@ Here are a few examples of what you can type to trigger the snippets:
 - `;fmsql` → Inserts `ExecuteSQL ( "SELECT field FROM table WHERE id = ?" ; "" ; "" ; id )`.
 
 For a full list and usage guide, see [USAGE.md](docs/USAGE.md).
+
+## Limits
+
+- The snippets insert text only. They do not read your FileMaker file, suggest field names or check the calculation.
+- Names such as `text`, `field` and `id` are placeholders for you to replace. Parts in curly braces are optional: delete them, or keep them and remove the braces.
+- Some triggers are the start of a longer one, for example `;fmgetuuid` and `;fmgetuuidnumber`. Alfred may expand the short one before you finish typing the long one. This has not been tested here. If it happens, change one of the keywords in Alfred.
+- The collection covers functions, not script steps. It does not include every function in the latest FileMaker release.
+- There are no tagged releases yet. The file on the `main` branch is the current version.
 
 ## Disclaimer
 
