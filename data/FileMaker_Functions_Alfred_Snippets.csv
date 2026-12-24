@@ -213,10 +213,10 @@ FM GetFieldName,;fmfieldname,GetFieldName ( field ),Miscellaneous
 FM GetLayoutObjectAttribute,;fmgetlayoutobjectattribute,GetLayoutObjectAttribute (  ),Miscellaneous
 FM GetLayoutObjectOwnerInfo,;fmgetlayoutobjectownerinfo,GetLayoutObjectOwnerInfo (  ),Miscellaneous
 FM GetRecordIDsFromFoundSet,;fmgetrecordidsfromfoundset,GetRecordIDsFromFoundSet (  ),Miscellaneous
-FM LayoutObjectUUID,;fmlayoutobjectuuid,LayoutObjectUUID (  ),Miscellaneous
+FM LayoutObjectUUID,;fmlayoutobjectuuid,LayoutObjectUUID,Miscellaneous
 FM BaseTableIDs,;fmbasetableids,BaseTableIDs (  ),Design
 FM BaseTableNames,;fmbasetablenames,BaseTableNames (  ),Design
-FM DatabaseNames,;fmdatabasenames,DatabaseNames (  ),Design
+FM DatabaseNames,;fmdatabasenames,DatabaseNames,Design
 FM FieldBounds,;fmfieldbounds,FieldBounds (  ),Design
 FM FieldComment,;fmfieldcomment,FieldComment (  ),Design
 FM FieldIDs,;fmfieldids,FieldIDs (  ),Design
