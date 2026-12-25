@@ -50,7 +50,8 @@ def lint_snippet(name: str, snippet: str) -> list[str]:
             errors.append(f"Snippet for '{name}' must be '{function}' with a space inside each parenthesis")
     elif re.match(rf"{re.escape(base)}\b", snippet) is None:
         errors.append(f"Snippet for '{name}' must start with '{base}'")
-    without_strings = re.sub(r'"[^"]*"', "", snippet)
+    # FileMaker writes a quotation mark inside a text constant as \" and a backslash as \\.
+    without_strings = re.sub(r'"(?:[^"\\]|\\.)*"', "", snippet, flags=re.DOTALL)
     if '"' in without_strings:
         errors.append(f"Unclosed quotation mark in '{name}'")
     closing = {")": "(", "]": "[", "}": "{"}

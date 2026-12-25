@@ -78,6 +78,9 @@ class TestBuildBundle(unittest.TestCase):
             ("FM Get(UUID)", "Get ( UUID )"),
             ("FM Sum", "Sum ( field {; field...} )"),
             ("FM Quote", 'Quote ( ")" )'),
+            ("FM Quote", r'Quote ( "\"" )'),
+            ("FM Quote", r'Quote ( "a \" ) b" )'),
+            ("FM Quote", r'Quote ( "\\" )'),
         ]
         bad = [
             ("FM DatabaseNames", "DatabaseNames (  )"),
@@ -87,6 +90,7 @@ class TestBuildBundle(unittest.TestCase):
             ("FM Abs", "Abs ( number"),
             ("FM Abs", "Abs ( number ]"),
             ("FM Abs", 'Abs ( "number )'),
+            ("FM Quote", r'Quote ( "\" )'),
             ("FM Abs", "Abs ( {clipboard} )"),
         ]
         for name, snippet in good:
