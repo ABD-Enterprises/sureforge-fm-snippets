@@ -12,7 +12,9 @@ The semicolon (`;`) is used as a prefix because it is rarely typed immediately b
 
 ## Examples by Category
 
-The expansions below are copied from `data/FileMaker_Functions_Alfred_Snippets.csv`, the source of the bundle. Some snippets expand to the function name with empty parentheses, such as `JSONSetElement (  )`.
+The expansions below are copied from `data/FileMaker_Functions_Alfred_Snippets.csv`, the source of the bundle. Parameter names such as `text` or `keyOrIndexOrPath` are placeholders: replace them with your own fields or values.
+
+Parts in curly braces are optional, as in the Claris help. The braces are notation, not part of the calculation: delete the optional part, or keep it and remove the braces. For example, `Lookup ( sourceField {; failExpression } )` becomes `Lookup ( sourceField )` or `Lookup ( sourceField ; failExpression )`.
 
 ### Logic
 - `;fmif` → `If ( test ; resultIfTrue ; resultIfFalse )`
@@ -22,12 +24,12 @@ The expansions below are copied from `data/FileMaker_Functions_Alfred_Snippets.c
 ### Text
 - `;fmsub` → `Substitute ( text ; [ searchString ; replacementString ] )`
 - `;fmpos` → `Position ( text ; searchString ; start ; occurrence )`
-- `;fmmiddlewords` → `MiddleWords (  )`
+- `;fmmiddlewords` → `MiddleWords ( text ; startingWord ; numberOfWords )`
 
 ### JSON
-- `;fmjsonsetelement` → `JSONSetElement (  )`
-- `;fmjsongetelement` → `JSONGetElement (  )`
-- `;fmjsonlistkeys` → `JSONListKeys (  )`
+- `;fmjsonsetelement` → `JSONSetElement ( json ; keyOrIndexOrPath ; value ; type )`
+- `;fmjsongetelement` → `JSONGetElement ( json ; keyOrIndexOrPath )`
+- `;fmjsonlistkeys` → `JSONListKeys ( json ; keyOrIndexOrPath )`
 
 ### SQL
 - `;fmsql` → `ExecuteSQL ( "SELECT field FROM table WHERE id = ?" ; "" ; "" ; id )`

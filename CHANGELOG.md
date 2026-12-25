@@ -29,6 +29,7 @@ PR title prefix matches the highest-tier label added:
 
 - `;fmdatabasenames` and `;fmlayoutobjectuuid` now insert `DatabaseNames` and `LayoutObjectUUID` without parentheses, as Claris documents them.
 - Docs: the README, `docs/USAGE.md`, `docs/INSTALL.md` and `docs/CONTRIBUTING.md` now quote only triggers and expansions that exist in the collection (10 of the 16 documented triggers did not exist), and retired ORC wording is removed from `SECURITY.md`, the pull request template and `internal/operator-notes/README.md` (#2).
+- 166 snippets that inserted empty parentheses now insert the parameter names from the Claris FileMaker Pro 26 help, with optional parts in curly braces. Pull request #22 proposed this first.
 
 ### [INTERNAL]
 
