@@ -213,10 +213,10 @@ FM GetFieldName,;fmfieldname,GetFieldName ( field ),Miscellaneous
 FM GetLayoutObjectAttribute,;fmgetlayoutobjectattribute,GetLayoutObjectAttribute ( objectName ; attributeName {; repetitionNumber ; portalRowNumber } ),Miscellaneous
 FM GetLayoutObjectOwnerInfo,;fmgetlayoutobjectownerinfo,GetLayoutObjectOwnerInfo ( objectID ),Miscellaneous
 FM GetRecordIDsFromFoundSet,;fmgetrecordidsfromfoundset,GetRecordIDsFromFoundSet ( type {; tableOccurrenceOrPortal } ),Miscellaneous
-FM LayoutObjectUUID,;fmlayoutobjectuuid,LayoutObjectUUID (  ),Miscellaneous
+FM LayoutObjectUUID,;fmlayoutobjectuuid,LayoutObjectUUID,Miscellaneous
 FM BaseTableIDs,;fmbasetableids,BaseTableIDs ( fileName ),Design
 FM BaseTableNames,;fmbasetablenames,BaseTableNames ( fileName ),Design
-FM DatabaseNames,;fmdatabasenames,DatabaseNames (  ),Design
+FM DatabaseNames,;fmdatabasenames,DatabaseNames,Design
 FM FieldBounds,;fmfieldbounds,FieldBounds ( fileName ; layoutName ; fieldName ),Design
 FM FieldComment,;fmfieldcomment,FieldComment ( fileName ; fieldName ),Design
 FM FieldIDs,;fmfieldids,FieldIDs ( fileName ; layoutName ),Design

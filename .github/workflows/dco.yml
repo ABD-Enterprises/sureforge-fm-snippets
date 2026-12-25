@@ -43,3 +43,12 @@ jobs:
             exit 1
           fi
           echo "Every commit is signed off."
+      # Runs in the required job so that a mismatch blocks the merge. No token is passed to it.
+      - name: Check the snippets and the Alfred bundle
+        run: |
+          git init --quiet snippets
+          cd snippets
+          git fetch --quiet --depth 1 "https://github.com/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git checkout --quiet FETCH_HEAD
+          python3 -m unittest discover -s tests
+          python3 tools/build-bundle.py --check
