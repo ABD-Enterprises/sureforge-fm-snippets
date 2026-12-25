@@ -9,20 +9,26 @@ Follow these steps to install the FileMaker Alfred Snippets collection.
 
 ## Steps
 
-1. **Download the Snippets File:**
-   Download the `.alfredsnippets` file from the root of this repository:
-   - [FileMaker_Functions.alfredsnippets](../FileMaker_Functions.alfredsnippets)
+1. **Download the snippets file.**
+   Download [FileMaker_Functions.alfredsnippets](https://github.com/ABD-Enterprises/sureforge-fm-snippets/raw/main/FileMaker_Functions.alfredsnippets) from <https://github.com/ABD-Enterprises/sureforge-fm-snippets>.
 
-2. **Import into Alfred:**
-   Double-click the downloaded `FileMaker_Functions.alfredsnippets` file. Alfred will prompt you to import the snippet collection. Confirm the import.
+2. **Import it into Alfred.**
+   Double-click the downloaded file. Alfred asks whether to import the collection. Confirm.
 
-3. **Verify Snippets are Enabled:**
-   - Open Alfred Preferences.
-   - Go to **Features** > **Snippets**.
-   - Make sure the checkbox next to "Automatically expand snippets by keyword" is **checked**.
+3. **Turn on automatic expansion.**
+   In Alfred Preferences, open **Features** > **Snippets** and check **Automatically expand snippets by keyword**. Alfred has this off by default.
 
-4. **Test with a Trigger:**
-   Open any text editor or a FileMaker Calculation dialog, and type one of the triggers, for example:
-   `;fmlet`
-   
-   If everything is set up correctly, the text should immediately expand into a multi-line `Let ( [ var = value ] ; result )` statement.
+4. **Allow Alfred in macOS.**
+   Open **System Settings** > **Privacy & Security** > **Accessibility** and turn on Alfred. Alfred needs this to recognise the keywords you type.
+
+5. **Try one.**
+   In a text editor or a FileMaker calculation, type `;fmif`. It should be replaced by `If ( test ; resultIfTrue ; resultIfFalse )`.
+
+## If Nothing Expands
+
+- If Alfred is already on in the Accessibility list, quit Alfred, remove it from the list, add it again and reopen it.
+- Turn on Alfred under **System Settings** > **Privacy & Security** > **Input Monitoring** as well. Alfred's help says some Macs need this.
+- In Alfred's Snippets preferences, check that the collection is enabled and that the checkbox next to the snippet is on.
+- Look for a warning there about secure entry. While another app holds secure input, no snippet can expand.
+
+These steps follow Alfred's own help: [setting up auto-expansion](https://www.alfredapp.com/help/features/snippets/auto-expansion/) and [snippet troubleshooting](https://www.alfredapp.com/help/troubleshooting/snippets/).

@@ -40,6 +40,7 @@ PR title prefix matches the highest-tier label added:
 - The MIT `LICENSE` now names SureForgeTech as the copyright holder; the licence text is unchanged.
 - Refresh the generated fleet core; preserve repository-specific instructions.
 
+- Docs: exact install steps with the macOS permission Alfred needs, a first-use example, known limits and the current repository address. Remove the retired planner notes and shorten the pull request template.
 - Add `AGENTS.md` (fleet agent-file standard) and a `CLAUDE.md` that imports it.
 
 ### [SECURITY]
