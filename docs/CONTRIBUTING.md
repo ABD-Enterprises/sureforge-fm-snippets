@@ -36,9 +36,14 @@ New snippets and improvements to existing ones are welcome as an issue or a pull
 - Snippets should use standard Claris FileMaker syntax exactly as it appears in the official documentation (e.g., matching capitalization and spacing).
 - Include optional parameters enclosed in curly braces `{}` where appropriate, mimicking FileMaker's calculation dialog auto-complete format.
 
-## For Maintainers
+## Changing the Snippets
 
-All snippet data is maintained in the CSV file `data/FileMaker_Functions_Alfred_Snippets.csv`; make additions and changes there.
+All snippet data is maintained in `data/FileMaker_Functions_Alfred_Snippets.csv`; make additions and changes there. Then rebuild the Alfred bundle from it. You need Python 3.9 or later, and not Alfred:
 
-### Regenerating the Alfred Bundle
-If you are a maintainer, you can generate a new `.alfredsnippets` file by importing the updated CSV into an Alfred collection, exporting the collection, and committing the new binary file to the repository.
+```bash
+python3 tools/build-bundle.py           # check the CSV and rebuild the bundle
+python3 tools/build-bundle.py --check   # confirm that the CSV and the bundle agree
+python3 -m unittest discover -s tests   # test the tool itself
+```
+
+Commit the CSV and `FileMaker_Functions.alfredsnippets` together. The pull request check fails if they differ, or if a name, keyword or unique id is repeated or invalid. A snippet keeps its unique id as long as its keyword stays the same.
